@@ -16,6 +16,8 @@ etc...
 ### Sass(SCSS) 튜터리얼 & 참고 문서들
 공식문서 : https://sass-lang.com/documentation
 
+https://sass-guidelin.es/ko/
+
 W3School : https://www.w3schools.com/sass/
 
 https://hangem-study.readthedocs.io/en/latest/css/sass/
