@@ -1,8 +1,4 @@
-# 웹 기술 팁&amp;테크 공유
-
-
-
-### Sass(SCSS) 마크업을 위한 환경 설치 (VScode 편집기 기준)
+# Sass(SCSS) 마크업을 위한 환경 설치 (VScode 편집기 기준)
 
 
 
