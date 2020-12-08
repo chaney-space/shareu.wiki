@@ -1,3 +1,35 @@
+
+####  ui swiper
+    let touchstartX = 0;
+    let touchstartY = 0;
+    let touchendX = 0;
+    let touchendY = 0;
+
+    const touchList = document.getElementById('expand');
+
+    touchList.addEventListener('touchstart', function (event) {
+      touchstartX = event.changedTouches[0].screenX;
+    }, false);
+    touchList.addEventListener('touchend', function (event) {
+      touchendX = event.changedTouches[0].screenX;
+      handleGesture();
+    }, false);
+
+    function handleGesture() {
+      if (touchendX < touchstartX) {
+        console.log('Swiped left');
+        touchList.classList.remove('show');
+      }
+      if (touchendX > touchstartX) {
+        console.log('Swiped right');
+        touchList.classList.add('show');
+      }
+    }
+
+
+
+
+
 # Touch Swipe
 
 `// ui swiper
